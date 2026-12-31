@@ -403,9 +403,9 @@ function buatBuku() {
   lembar.appendRow(["Waktu", "Suhu (°C)", "Lembap (%)", "Kipas nyala (menit)", "Mulai nyala (kali)"]);
   lembar.setFrozenRows(1);
   lembar.getRange("A2:A").setNumberFormat("yyyy-MM-dd HH:mm");
-  lembar.setColumnWidth(1, 140);
+  lembar.setColumnWidths(1, 5, 140);
   simpan.setProperty("BUKU", buku.getId());
-  lembar.insertChart(lembar.newChart().asLineChart().addRange(lembar.getRange("A:B")).setNumHeaders(1).setTitle("Suhu kamar").setPosition(2, 7, 0, 0).build());
+  lembar.insertChart(lembar.newChart().asLineChart().addRange(lembar.getRange("A:B")).setNumHeaders(1).setTitle("Suhu kamar").setRange(20, 40).setPosition(2, 7, 0, 0).build());
   console.log("Buku catatannya: " + buku.getUrl());
 }
 

@@ -17,7 +17,7 @@ export function muat({ sifat = {}, fetch = fetchAsli } = {}) {
   // Google Sheets secukupnya. isi: baris-barisnya, termasuk judul.
   const isi = [], diam = new Proxy({}, { get: () => () => diam });
   const lembar = {
-    getLastRow: () => isi.length, appendRow: (b) => isi.push(b), setFrozenRows() {}, setColumnWidth() {}, newChart: () => diam, insertChart() {},
+    getLastRow: () => isi.length, appendRow: (b) => isi.push(b), setFrozenRows() {}, setColumnWidths() {}, newChart: () => diam, insertChart() {},
     getRange: (b, k, n) => typeof b === "string" ? diam : {
       setValues: (v) => v.forEach((x, i) => { isi[b - 1 + i] = x; }),
       getValues: () => { if (b < 1 || n < 1 || b - 1 + n > isi.length) throw new Error("di luar lembar"); return isi.slice(b - 1, b - 1 + n); },

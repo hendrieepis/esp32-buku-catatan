@@ -1,11 +1,11 @@
 #include <Arduino.h>
-#include <DHT.h>
 #include <HTTPClient.h>
 #include <Preferences.h>
 #include <RelayAman.h>
 #include <WiFi.h>
 #include <WiFiClientSecure.h>
 #include "catatan.h"
+#include "dht11.h"
 #include "perintah.h"
 #include "secrets.h"
 
@@ -122,7 +122,6 @@ void tungguPesan(void *) {
 
 RelayAman kipas(PIN_RELAY);
 Preferences simpanan;       // tetap ada walaupun listrik mati
-DHT sensor(PIN_SENSOR, DHT11);
 Jadwal jadwal;
 AturanSuhu aturan;          // yang dipakai cuma salah satu: jadwal atau suhu
 Perintah draf;              // menunggu dijawab "ya"
@@ -188,13 +187,10 @@ bool sensorSehat() { return terbaca && millis() - terbaca < BACAAN_BASI; }
 // Membaca sensor, lalu menyalakan atau mematikan kipas. Tidak perlu internet.
 // Dimatikan orang waktu masih panas? Tetap mati sampai kamarnya dingin dulu.
 void ikutiSuhu() {
-  float c = sensor.readTemperature(), l = sensor.readHumidity();
-  if (isnan(c) || isnan(l)) {  // coba lagi nanti
+  if (!bacaDht11(PIN_SENSOR, suhu, lembap)) {  // coba lagi nanti
     Serial.println("Sensor suhu tidak terbaca. Cek kabelnya.");
     return;
   }
-  suhu = c;
-  lembap = l;
   terbaca = millis();
   buku.bacaan(suhu, lembap);
   if (!aturan.nyala) return;
@@ -294,7 +290,6 @@ void setup() {
   Serial.begin(115200);
   Serial.setTxTimeoutMs(0);  // jangan menunggu kalau Monitor tidak dibuka
   kipas.mulai();
-  sensor.begin();
   pinMode(PIN_TOMBOL, INPUT_PULLUP);
   simpanan.begin("kipas");
   Jadwal lama;
