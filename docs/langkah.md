@@ -224,9 +224,9 @@ Berubah pikiran? Izinnya bisa dicabut di pengaturan akun Google kalian.
 
         const char ZONA[] = "WIB-7";  // WITA-8 atau WIT-9, sesuai tempat alatnya
 
-    `ZONA` di `Kode.gs` juga perlu diganti: `Asia/Makassar` untuk WITA, `Asia/Jayapura` untuk WIT.
-
     Tandanya memang minus. Itu cara penulisan zona waktu di ESP32, bukan salah ketik.
+
+    `ZONA` di `Kode.gs` juga perlu diganti: `Asia/Makassar` untuk WITA, `Asia/Jayapura` untuk WIT.
 
 **Berhasil kalau** di monitor muncul `Wi-Fi tersambung. Kirim pesan ke bot kalian.`
 
