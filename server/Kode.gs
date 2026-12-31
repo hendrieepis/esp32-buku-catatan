@@ -302,7 +302,7 @@ function catat(daftar) {
     if (baru.length) {
       const lembar = SpreadsheetApp.openById(rahasia("BUKU")).getSheets()[0];
       lembar.getRange(lembar.getLastRow() + 1, 1, baru.length, 5).setValues(baru.map(([waktu, suhu, lembap, detik, kali]) =>
-        [new Date(waktu * 1000), suhu ?? "", lembap ?? "", Math.round(detik / 6) / 10, kali]));
+        [new Date(waktu * 1000), suhu === null ? "" : suhu, lembap === null ? "" : lembap, Math.round(detik / 6) / 10, kali]));
       simpan.setProperty("TERCATAT", String(baru[baru.length - 1][0]));
     }
     return daftar.length;
@@ -355,7 +355,8 @@ function fakta(buku, rentang) {
   const panjang = akhir - mulai > 1.5 * SEHARI, kotak = {};
   for (const b of baris) {
     const nama = panjang ? namaHari(b.waktu - 1) + " " + tanggal(b.waktu - 1).slice(8) : kapan(b.waktu - 1).replace(/\d\d$/, "00");
-    (kotak[nama] ??= []).push(b);
+    if (!kotak[nama]) kotak[nama] = [];
+    kotak[nama].push(b);
   }
   const rinci = Object.entries(kotak).map(([nama, isi]) => {
     const k = ringkas(isi);
