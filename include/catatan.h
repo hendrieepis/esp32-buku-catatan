@@ -13,7 +13,12 @@ struct Catatan {
 
 class Pencatat {
  public:
-  void bacaan(float suhu, float lembap) { jumlahSuhu += suhu; jumlahLembap += lembap; banyak++; }
+  // Rata-rata tidak perlu menyimpan semua angka. Cukup jumlahnya dan banyaknya.
+  void bacaan(float suhu, float lembap) {
+    jumlahSuhu += suhu;
+    jumlahLembap += lembap;
+    banyak++;
+  }
   void lewat(uint32_t milidetik, bool menyala) { if (menyala) nyala += milidetik; }
   void mulaiNyala() { if (kali < 255) kali++; }
 
@@ -21,7 +26,10 @@ class Pencatat {
   Catatan tutup(uint32_t detik) {
     Catatan c;
     c.detik = detik;
-    if (banyak) { c.suhu = jumlahSuhu / banyak; c.lembap = jumlahLembap / banyak; }
+    if (banyak) {
+      c.suhu = jumlahSuhu / banyak;
+      c.lembap = jumlahLembap / banyak;
+    }
     c.nyala = (nyala + 500) / 1000;
     c.kali = kali;
     *this = Pencatat();

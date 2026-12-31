@@ -97,7 +97,8 @@ void tungguPesan(void *) {
       delay(10000);
       continue;
     }
-    if (jumlahKiriman && (j["dicatat"] | 0) >= jumlahKiriman) {
+    int aman = j["dicatat"] | 0;
+    if (jumlahKiriman && aman >= jumlahKiriman) {
       Serial.printf("%d catatan tersimpan.\n", jumlahKiriman);
       jumlahKiriman = 0;
     }

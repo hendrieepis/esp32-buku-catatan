@@ -388,7 +388,8 @@ function cerita(kalimat, rentang) {
 
 // Ada angka yang tidak berasal dari hitungan kita? Berarti AI mengarang.
 function angkanyaBenar(teks, bahan) {
-  const angka = (s) => s.match(/\d+(?:[.,]\d+)?/g) || [], boleh = new Set(angka(bahan));
+  const angka = (s) => s.match(/\d+(?:[.,]\d+)?/g) || [];
+  const boleh = new Set(angka(bahan));
   return angka(teks).every((a) => boleh.has(a));
 }
 
