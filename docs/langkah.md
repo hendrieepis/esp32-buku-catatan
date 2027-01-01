@@ -2,7 +2,7 @@
 
 Kerjakan berurutan. Tiap langkah ada tanda berhasilnya, jadi kalau macet, kalian tahu macetnya di mana.
 
-Alat episode 6 sudah jalan? Langsung ke [jalan pintas](#jalan-pintas-dari-episode-6).
+Alat episode 7 sudah jalan? Langsung ke [jalan pintas](#jalan-pintas-dari-episode-7).
 
 | Langkah | Hasilnya |
 |---|---|
@@ -261,14 +261,14 @@ Biarkan alatnya menyala sampai pagi, lalu tanyakan:
 
 Internetnya sempat mati? Tidak apa-apa. Catatannya ditahan di alat sampai sehari, lalu menyusul. Yang hilang cuma kalau listrik alatnya ikut mati sebelum sempat terkirim.
 
-## Jalan pintas dari episode 6
+## Jalan pintas dari episode 7
 
 Kabel dan sensornya tidak berubah. Yang diganti program alat dan isi servernya.
 
 **Alatnya:**
 
 1. Kerjakan [langkah 1](#1-ambil-programnya).
-2. Salin `include/secrets.h` dari folder episode 6 ke folder `include` yang baru. Isinya sama persis.
+2. Salin `include/secrets.h` dari folder episode 7 ke folder `include` yang baru. Isinya sama persis.
 3. `ZONA` kalian bukan `WIB-7`? Ganti lagi di `src/main.cpp`.
 4. **Upload**. Aturan suhu dan jadwal yang lama tetap tersimpan.
 

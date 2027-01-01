@@ -31,4 +31,4 @@
 - [UrlFetchApp](https://developers.google.com/apps-script/reference/url-fetch/url-fetch-app)
 - [Dokumentasi DeepSeek](https://api-docs.deepseek.com/)
 
-Videonya: [episode 7 seri ESP32 + AI](https://youtu.be/N0NWR7mwQCQ). Ini lanjutan dari [episode 6, kipas yang merasakan suhu](https://hendrieepis.github.io/esp32-kipas-suhu/).
+Videonya: [episode 8 seri ESP32 + AI](https://youtu.be/tdePcNadTqI). Ini lanjutan dari [episode 7, kipas yang merasakan suhu](https://hendrieepis.github.io/esp32-kipas-suhu/).

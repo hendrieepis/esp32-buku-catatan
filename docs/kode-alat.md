@@ -4,8 +4,8 @@
 |---|---|
 | `include/catatan.h` | **baru**: meringkas 5 menit jadi satu baris |
 | `include/dht11.h` | membaca sensornya |
-| `include/suhu.h` | aturan suhu, dari [episode 6](https://hendrieepis.github.io/esp32-kipas-suhu/kode-alat/) |
-| `include/jadwal.h` | jadwal, dari [episode 4](https://hendrieepis.github.io/esp32-jadwal-kalimat/kode-alat/) |
+| `include/suhu.h` | aturan suhu, dari [episode 7](https://hendrieepis.github.io/esp32-kipas-suhu/kode-alat/) |
+| `include/jadwal.h` | jadwal, dari [episode 5](https://hendrieepis.github.io/esp32-jadwal-kalimat/kode-alat/) |
 | `src/main.cpp` | Wi-Fi, sensor, relay, dan pengiriman catatan |
 
 ## 1. Menambah, lalu melupakan

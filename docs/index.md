@@ -39,6 +39,6 @@ Karena AI bisa mengarang angka, dan kedengarannya tetap meyakinkan. Jadi tugasny
 
 !!! note "Kapan tidak perlu?"
 
-    Cuma mau tahu suhu sekarang? [Episode 6](https://hendrieepis.github.io/esp32-kipas-suhu/) sudah cukup.
+    Cuma mau tahu suhu sekarang? [Episode 7](https://hendrieepis.github.io/esp32-kipas-suhu/) sudah cukup.
 
 [Mulai dari yang disiapkan](persiapan.md){ .tombol }
