@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="id" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://hendrieepis.github.io/esp32-buku-catatan/cara-kerja/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Cara kerjanya - Kipas yang Punya Buku Catatan</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../gaya.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Cara kerjanya";
+        var mkdocs_page_input_path = "cara-kerja.md";
+        var mkdocs_page_url = "/esp32-buku-catatan/cara-kerja/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Kipas yang Punya Buku Catatan
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Telusuri dokumen" aria-label="Telusuri dokumen" title="Ketik istilah pencarian di sini" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Menu navigasi">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Kenapa perlu</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../persiapan/">Yang disiapkan</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../langkah/">Langkah demi langkah</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Cara kerjanya</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#satu-baris-isinya-apa">Satu baris isinya apa?</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#perjalanan-satu-baris">Perjalanan satu baris</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#kalau-internetnya-mati">Kalau internetnya mati</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#dari-pertanyaan-jadi-cerita">Dari pertanyaan jadi cerita</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#mana-yang-memakai-token">Mana yang memakai token?</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../rata-rata/">Mean atau median</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../kode-server/">Bedah kode server</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../kode-alat/">Bedah kode alat</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../kabel/">Tes kabel jumper</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../tantangan/">Tantangan</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../masalah/">Kalau ada masalah</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../catatan/">Catatan</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Menu navigasi seluler">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Kipas yang Punya Buku Catatan</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Dokumen"></a></li>
+      <li class="breadcrumb-item active">Cara kerjanya</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="cara-kerjanya">Cara kerjanya</h1>
+<p>Ada dua pekerjaan yang terpisah: <strong>mencatat</strong> dan <strong>bercerita</strong>. Mencatat jalan terus tanpa AI. Bercerita cuma waktu kalian bertanya.</p>
+<h2 id="satu-baris-isinya-apa">Satu baris isinya apa?</h2>
+<p>Ini baris sungguhan dari buku kami, 31 Desember 2026:</p>
+<table>
+<thead>
+<tr>
+<th>Waktu</th>
+<th>Suhu</th>
+<th>Lembap</th>
+<th>Kipas nyala (menit)</th>
+<th>Mulai nyala (kali)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>08:00</td>
+<td>30,2</td>
+<td>78</td>
+<td>5</td>
+<td>1</td>
+</tr>
+<tr>
+<td>08:05</td>
+<td>30,2</td>
+<td>77</td>
+<td>5</td>
+<td>0</td>
+</tr>
+<tr>
+<td>08:10</td>
+<td>30,2</td>
+<td>77</td>
+<td>5</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Suhu dan lembap</strong> itu rata-rata selama 5 menit, bukan angka terakhir. <a href="../rata-rata/">Alasannya di sini</a>.</li>
+<li><strong>Kipas nyala 5</strong> berarti menyala terus selama 5 menit itu.</li>
+<li><strong>Mulai nyala 0</strong> berarti kipasnya sudah menyala dari baris sebelumnya.</li>
+</ul>
+<h2 id="perjalanan-satu-baris">Perjalanan satu baris</h2>
+<ol>
+<li>Sensor dibaca tiap 2,5 detik.</li>
+<li>Lima menit sekali, alat menutup satu baris dan menaruhnya di antrean.</li>
+<li>Alat memang rutin menghubungi server untuk menanyakan pesan Telegram. Catatannya <strong>menumpang</strong> di situ, jadi tidak perlu jalan baru.</li>
+<li>Server menulis barisnya ke Google Sheets, lalu menjawab sudah berapa yang aman.</li>
+<li>Baru setelah itu alat melupakannya.</li>
+</ol>
+<h2 id="kalau-internetnya-mati">Kalau internetnya mati</h2>
+<table>
+<thead>
+<tr>
+<th>Yang terjadi</th>
+<th>Akibatnya</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Internet mati</td>
+<td>catatan ditahan di alat, paling banyak 288 baris, yaitu sehari</td>
+</tr>
+<tr>
+<td>Internet nyala lagi</td>
+<td>disetor bertahap, 24 baris sekali kirim</td>
+</tr>
+<tr>
+<td>Mati lebih dari sehari</td>
+<td>baris yang paling lama dibuang</td>
+</tr>
+<tr>
+<td>Jawaban server hilang di jalan</td>
+<td>alat mengirim ulang, server melewati yang sudah ada</td>
+</tr>
+<tr>
+<td><strong>Listrik alatnya mati</strong></td>
+<td>catatan yang belum disetor <strong>hilang</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Baris keempat gampang terlupa. Bayangkan servernya sudah menulis, tapi jawabannya tidak sampai. Alatnya mengira gagal, lalu mengirim lagi. Tanpa penjagaan, barisnya jadi dobel. Karena itu server mengingat waktu catatan terakhir.</p>
+<h2 id="dari-pertanyaan-jadi-cerita">Dari pertanyaan jadi cerita</h2>
+<p>Misalnya ditanya "semalam kamarku panas nggak?"</p>
+<ol>
+<li><strong>AI memahami waktunya:</strong> dari kemarin jam 18.00 sampai hari ini jam 06.00.</li>
+<li><strong>Program mencari tanggalnya</strong>, membaca baris di rentang itu, lalu menghitung paling panas, paling dingin, rata-rata, dan lama kipas menyala.</li>
+<li><strong>AI menceritakan</strong> hasil hitungan itu, paling banyak tiga kalimat.</li>
+<li><strong>Program memeriksa</strong>: semua angka di ceritanya harus ada di hitungan.</li>
+</ol>
+<p>Ada satu angka saja yang tidak dikenal? Ceritanya dibuang, dan kalian menerima ringkasan buatan program:</p>
+<pre><code>Rabu jam 18.00 sampai Kamis jam 06.00:
+- Paling panas 31,2°C, Rabu jam 21.40
+- Paling dingin 26,1°C, Kamis jam 05.10
+- Rata-rata 29,5°C, lembap 60%
+- Kipas mulai menyala 1 kali, total 13 menit
+</code></pre>
+<p>Kurang manis, tapi angkanya dari buku.</p>
+<div class="admonition warning">
+<p class="admonition-title">Pemeriksanya tidak sempurna</p>
+<p>Yang diperiksa cuma <strong>ada atau tidaknya</strong> angka itu. Kalau AI menyebut suhu paling panas sebagai rata-rata, angkanya memang ada, jadi lolos. Angka yang ditulis dengan huruf juga tidak tertangkap. Kalau ragu, buka bukunya.</p>
+</div>
+<h2 id="mana-yang-memakai-token">Mana yang memakai token?</h2>
+<table>
+<thead>
+<tr>
+<th>Kejadian</th>
+<th>Memakai token AI?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mencatat tiap 5 menit, seharian</td>
+<td>tidak</td>
+</tr>
+<tr>
+<td>Kipas menyala atau mati sendiri</td>
+<td>tidak</td>
+</tr>
+<tr>
+<td>Kabar otomatis</td>
+<td>tidak</td>
+</tr>
+<tr>
+<td>Bertanya "suhu kamarku berapa?"</td>
+<td>ya, sekali</td>
+</tr>
+<tr>
+<td>Bertanya tentang waktu yang lewat</td>
+<td><strong>ya, dua kali</strong>: memahami, lalu bercerita</td>
+</tr>
+<tr>
+<td>Bertanya lewat voice note</td>
+<td><strong>ya, tiga kali</strong>: ditambah mendengarkan</td>
+</tr>
+</tbody>
+</table>
+<p>Membuka bukunya langsung di Google Sheets tidak memakai token sama sekali.</p>
+<p><a class="tombol" href="../rata-rata/">Mean atau median?</a></p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Navigasi Footer">
+        <a href="../langkah/" class="btn btn-neutral float-left" title="Langkah demi langkah"><span class="icon icon-circle-arrow-left"></span> Sebelumnya</a>
+        <a href="../rata-rata/" class="btn btn-neutral float-right" title="Mean atau median">Selanjutnya <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Dibangun dengan <a href="https://www.mkdocs.org/">MkDocs</a> menggunakan <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> yang disediakan oleh <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versi">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/hendrieepis/esp32-buku-catatan" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="../langkah/" style="color: #fcfcfc">&laquo; Sebelumnya</a></span>
+    
+    
+      <span><a href="../rata-rata/" style="color: #fcfcfc">Selanjutnya &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

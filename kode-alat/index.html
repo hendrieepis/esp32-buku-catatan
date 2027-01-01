@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="id" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://hendrieepis.github.io/esp32-buku-catatan/kode-alat/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Bedah kode alat - Kipas yang Punya Buku Catatan</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../gaya.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Bedah kode alat";
+        var mkdocs_page_input_path = "kode-alat.md";
+        var mkdocs_page_url = "/esp32-buku-catatan/kode-alat/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Kipas yang Punya Buku Catatan
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Telusuri dokumen" aria-label="Telusuri dokumen" title="Ketik istilah pencarian di sini" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Menu navigasi">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Kenapa perlu</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../persiapan/">Yang disiapkan</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../langkah/">Langkah demi langkah</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../cara-kerja/">Cara kerjanya</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../rata-rata/">Mean atau median</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../kode-server/">Bedah kode server</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Bedah kode alat</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-menambah-lalu-melupakan">1. Menambah, lalu melupakan</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-menutup-satu-baris">2. Menutup satu baris</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-antrean-sehari">3. Antrean sehari</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-baru-dilupakan-setelah-aman">4. Baru dilupakan setelah aman</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#5-membaca-sensor-dan-kenapa-tanpa-library">5. Membaca sensor, dan kenapa tanpa library</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#mengubah-jarak-mencatat">Mengubah jarak mencatat</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../kabel/">Tes kabel jumper</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../tantangan/">Tantangan</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../masalah/">Kalau ada masalah</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../catatan/">Catatan</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Menu navigasi seluler">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Kipas yang Punya Buku Catatan</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Dokumen"></a></li>
+      <li class="breadcrumb-item active">Bedah kode alat</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="bedah-kode-alat">Bedah kode alat</h1>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Isinya</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>include/catatan.h</code></td>
+<td><strong>baru</strong>: meringkas 5 menit jadi satu baris</td>
+</tr>
+<tr>
+<td><code>include/dht11.h</code></td>
+<td>membaca sensornya</td>
+</tr>
+<tr>
+<td><code>include/suhu.h</code></td>
+<td>aturan suhu, dari <a href="https://hendrieepis.github.io/esp32-kipas-suhu/kode-alat/">episode 7</a></td>
+</tr>
+<tr>
+<td><code>include/jadwal.h</code></td>
+<td>jadwal, dari <a href="https://hendrieepis.github.io/esp32-jadwal-kalimat/kode-alat/">episode 5</a></td>
+</tr>
+<tr>
+<td><code>src/main.cpp</code></td>
+<td>Wi-Fi, sensor, relay, dan pengiriman catatan</td>
+</tr>
+</tbody>
+</table>
+<h2 id="1-menambah-lalu-melupakan">1. Menambah, lalu melupakan</h2>
+<pre><code class="language-cpp">  void bacaan(float suhu, float lembap) {
+    jumlahSuhu += suhu;
+    jumlahLembap += lembap;
+    banyak++;
+  }
+</code></pre>
+<p>Dipanggil tiap kali sensor terbaca. <code>+=</code> artinya "tambahkan ke yang sudah ada", dan <code>banyak++</code> artinya "naikkan satu".</p>
+<p>Suhunya sendiri tidak disimpan. <a href="../rata-rata/#harus-menyimpan-120-angka-dulu">Kenapa cukup begitu</a>?</p>
+<h2 id="2-menutup-satu-baris">2. Menutup satu baris</h2>
+<pre><code class="language-cpp">    if (banyak) {
+      c.suhu = jumlahSuhu / banyak;
+      c.lembap = jumlahLembap / banyak;
+    }
+</code></pre>
+<p><code>if (banyak)</code> menjaga supaya tidak membagi dengan nol. Sensornya mati 5 menit penuh? Suhunya dibiarkan <code>NAN</code>, artinya "bukan angka", dan di buku jadi kotak kosong. Kosong lebih jujur daripada 0 derajat.</p>
+<p>Baris terakhirnya:</p>
+<pre><code class="language-cpp">    *this = Pencatat();
+</code></pre>
+<p>Artinya "ganti diriku dengan yang baru". Semua hitungan kembali nol, siap untuk 5 menit berikutnya.</p>
+<h2 id="3-antrean-sehari">3. Antrean sehari</h2>
+<pre><code class="language-cpp">void catat() {
+  Catatan c = buku.tutup(umurAlat()), buang;
+  if (!uxQueueSpacesAvailable(kotakCatatan)) xQueueReceive(kotakCatatan, &amp;buang, 0);
+  xQueueSend(kotakCatatan, &amp;c, 0);
+}
+</code></pre>
+<p><code>kotakCatatan</code> muat 288 catatan: 12 per jam, dikali 24 jam. Penuh? Yang paling lama dikeluarkan dulu, baru yang baru masuk.</p>
+<p>Yang dicatat <code>umurAlat()</code>, yaitu detik sejak alat menyala, <strong>bukan jam</strong>. Kalau internet mati waktu alat baru menyala, jamnya memang belum diketahui. Jamnya dihitung belakangan, waktu mau dikirim:</p>
+<pre><code class="language-cpp">    waktuKiriman[jumlahKiriman] = kini - (umurAlat() - kiriman[jumlahKiriman].detik);
+</code></pre>
+<p>Dibaca: sekarang, dikurangi berapa detik yang lalu catatan itu dibuat.</p>
+<h2 id="4-baru-dilupakan-setelah-aman">4. Baru dilupakan setelah aman</h2>
+<pre><code class="language-cpp">    int aman = j[&quot;dicatat&quot;] | 0;
+    if (jumlahKiriman &amp;&amp; aman &gt;= jumlahKiriman) {
+      Serial.printf(&quot;%d catatan tersimpan.\n&quot;, jumlahKiriman);
+      jumlahKiriman = 0;
+    }
+</code></pre>
+<p><code>| 0</code> di sini berarti "kalau tidak ada, anggap 0". Server lama yang belum diterbitkan ulang tidak mengirim <code>dicatat</code>, jadi catatannya tetap ditahan, bukan hilang.</p>
+<p>Ini pola yang sama dengan resi paket: jangan membuang salinannya sebelum yang di sana bilang sudah terima.</p>
+<h2 id="5-membaca-sensor-dan-kenapa-tanpa-library">5. Membaca sensor, dan kenapa tanpa library</h2>
+<p>Waktu episode ini dibuat, bukunya sudah jadi tapi <strong>barisnya tidak masuk-masuk</strong>. Ternyata alatnya restart sendiri, dan catatan 5 menitnya ikut hilang.</p>
+<p>Penyebabnya library sensor yang kami pakai. DHT11 mengirim pulsa yang sangat pendek, jadi selama membaca, interupsinya dimatikan. Kalau satu pulsa terlewat, library itu terus menunggu. ESP32-C6 cuma memberi waktu 0,3 detik. Lewat dari itu, programnya dianggap macet, lalu alatnya restart.</p>
+<p>Di <code>include/dht11.h</code>, menunggunya kita batasi:</p>
+<pre><code class="language-cpp">  while (digitalRead(pin) == keadaan)
+    if (micros() - mulai &gt; 200) return -1;
+</code></pre>
+<p>Pulsa DHT11 paling lama sekitar 90 mikrodetik. Sudah 200 dan belum berubah? Berhenti, lalu coba lagi 2,5 detik kemudian.</p>
+<p><strong>Pelajarannya:</strong> data yang bolong sering bukan salah yang mencatat. Buka Monitor, dan cari tulisan <code>rst:</code> atau <code>Interrupt wdt timeout</code>.</p>
+<h2 id="mengubah-jarak-mencatat">Mengubah jarak mencatat</h2>
+<p>Angkanya ada di <strong>dua tempat</strong>, dan harus cocok:</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Baris</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>src/main.cpp</code></td>
+<td><code>const uint32_t JARAK_CATAT = 300;</code>, dalam detik</td>
+</tr>
+<tr>
+<td><code>server/Kode.gs</code></td>
+<td><code>const JARAK_CATAT = 5;</code>, dalam menit</td>
+</tr>
+</tbody>
+</table>
+<p><a class="tombol" href="../kabel/">Tes kabel jumper</a></p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Navigasi Footer">
+        <a href="../kode-server/" class="btn btn-neutral float-left" title="Bedah kode server"><span class="icon icon-circle-arrow-left"></span> Sebelumnya</a>
+        <a href="../kabel/" class="btn btn-neutral float-right" title="Tes kabel jumper">Selanjutnya <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Dibangun dengan <a href="https://www.mkdocs.org/">MkDocs</a> menggunakan <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> yang disediakan oleh <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versi">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/hendrieepis/esp32-buku-catatan" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="../kode-server/" style="color: #fcfcfc">&laquo; Sebelumnya</a></span>
+    
+    
+      <span><a href="../kabel/" style="color: #fcfcfc">Selanjutnya &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

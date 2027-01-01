@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="id" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://hendrieepis.github.io/esp32-buku-catatan/tantangan/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tantangan - Kipas yang Punya Buku Catatan</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../gaya.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tantangan";
+        var mkdocs_page_input_path = "tantangan.md";
+        var mkdocs_page_url = "/esp32-buku-catatan/tantangan/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Kipas yang Punya Buku Catatan
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Telusuri dokumen" aria-label="Telusuri dokumen" title="Ketik istilah pencarian di sini" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Menu navigasi">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Kenapa perlu</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../persiapan/">Yang disiapkan</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../langkah/">Langkah demi langkah</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../cara-kerja/">Cara kerjanya</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../rata-rata/">Mean atau median</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../kode-server/">Bedah kode server</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../kode-alat/">Bedah kode alat</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../kabel/">Tes kabel jumper</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Tantangan</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-mencatat-tiap-10-menit">1. Mencatat tiap 10 menit</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-ganti-mean-jadi-median">2. Ganti mean jadi median</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-kipas-yang-tidak-gampang-kaget">3. Kipas yang tidak gampang kaget</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../masalah/">Kalau ada masalah</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../catatan/">Catatan</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Menu navigasi seluler">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Kipas yang Punya Buku Catatan</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Dokumen"></a></li>
+      <li class="breadcrumb-item active">Tantangan</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tantangan">Tantangan</h1>
+<p>Dari yang paling mudah.</p>
+<h2 id="1-mencatat-tiap-10-menit">1. Mencatat tiap 10 menit</h2>
+<p>Ubah supaya satu baris mewakili 10 menit.</p>
+<p>Petunjuk: <a href="../kode-alat/#mengubah-jarak-mencatat">angkanya ada di dua tempat</a>. Kalau cuma satu yang diganti, bagian mana yang jadi salah?</p>
+<p><strong>Coba buktikan:</strong> jarak dua baris yang baru harus 10 menit. Sekarang antreannya cukup untuk berapa lama kalau internet mati?</p>
+<h2 id="2-ganti-mean-jadi-median">2. Ganti mean jadi median</h2>
+<p>Median <a href="../rata-rata/#pilihan-3-median-atau-angka-yang-di-tengah">lebih kebal terhadap angka yang ngawur</a>. Yang perlu diubah cuma <code>include/catatan.h</code>.</p>
+<p>Petunjuk: sekarang semua angkanya harus disimpan. Di mana, dan berapa banyak?</p>
+<details>
+<summary>Lihat jawabannya</summary>
+<p>Tambahkan di bagian atas:</p>
+<pre><code class="language-cpp">#include &lt;algorithm&gt;
+</code></pre>
+<p>Ganti isi <code>bacaan</code>, supaya angkanya disimpan:</p>
+<pre><code class="language-cpp">  void bacaan(float suhu, float lembap) {
+    if (banyak == PALING_BANYAK) return;
+    semuaSuhu[banyak] = suhu;
+    semuaLembap[banyak] = lembap;
+    banyak++;
+  }
+</code></pre>
+<p>Di <code>tutup</code>, ganti pembagiannya:</p>
+<pre><code class="language-cpp">    if (banyak) {
+      c.suhu = tengah(semuaSuhu, banyak);
+      c.lembap = tengah(semuaLembap, banyak);
+    }
+</code></pre>
+<p>Di bagian <code>private</code>, ganti baris <code>float jumlahSuhu = 0, jumlahLembap = 0;</code> dengan ini:</p>
+<pre><code class="language-cpp">  static const int PALING_BANYAK = 150;  // 5 menit butuh sekitar 120
+  float semuaSuhu[PALING_BANYAK], semuaLembap[PALING_BANYAK];
+
+  static float tengah(float *angka, int banyak) {
+    std::sort(angka, angka + banyak);
+    if (banyak % 2) return angka[banyak / 2];
+    return (angka[banyak / 2 - 1] + angka[banyak / 2]) / 2;
+  }
+</code></pre>
+<p><code>std::sort</code> mengurutkan dari yang terkecil. Kalau banyaknya ganjil, yang di tengah cuma satu. Kalau genap, ada dua, jadi diambil tengah-tengahnya.</p>
+<p><code>PALING_BANYAK</code> menjaga supaya tidak menulis di luar tempatnya. Sudah mengerjakan tantangan 1? Bacaannya jadi sekitar 240, jadi naikkan ke 300.</p>
+</details>
+<p><strong>Coba buktikan:</strong> tiup sensornya sebentar di tengah 5 menit. Suhu di barisnya hampir tidak berubah.</p>
+<h2 id="3-kipas-yang-tidak-gampang-kaget">3. Kipas yang tidak gampang kaget</h2>
+<p>Aturan suhu masih memakai satu bacaan. Sensornya tertiup napas sekali, kipasnya bisa langsung menyala. Pakailah median dari 5 bacaan terakhir, dengan <a href="../rata-rata/#harus-menunggu-120-angka-terus">jendela geser</a>.</p>
+<details>
+<summary>Lihat jawabannya</summary>
+<p>Buat file <code>include/geser.h</code>:</p>
+<pre><code class="language-cpp">#pragma once
+#include &lt;algorithm&gt;
+class Penyaring {
+ public:
+  float saring(float baru) {
+    angka[berikutnya] = baru;                 // yang paling lama tertimpa
+    berikutnya = (berikutnya + 1) % LEBAR;
+    if (banyak &lt; LEBAR) banyak++;
+    float urut[LEBAR];
+    std::copy(angka, angka + banyak, urut);   // yang asli jangan diurutkan
+    std::sort(urut, urut + banyak);
+    return urut[banyak / 2];
+  }
+
+ private:
+  static const int LEBAR = 5;
+  float angka[LEBAR];
+  int banyak = 0, berikutnya = 0;
+};
+</code></pre>
+<p><code>% LEBAR</code> membuat hitungannya berputar: 0, 1, 2, 3, 4, lalu 0 lagi. Jadi angka baru selalu menimpa yang paling lama.</p>
+<p>Di <code>src/main.cpp</code>, tambahkan <code>#include "geser.h"</code> di atas, lalu satu baris di bawah <code>Pencatat buku;</code>:</p>
+<pre><code class="language-cpp">Penyaring saringSuhu;
+</code></pre>
+<p>Terakhir, di <code>ikutiSuhu</code>, saring dulu sebelum dibandingkan:</p>
+<pre><code class="language-cpp">  buku.bacaan(suhu, lembap);
+  float halus = saringSuhu.saring(suhu);
+</code></pre>
+<pre><code class="language-cpp">  panas = sedangPanas(aturan, halus, tadi);
+</code></pre>
+</details>
+<p>Hasilnya waktu diuji di laptop, dengan aturan nyala 30:</p>
+<table>
+<thead>
+<tr>
+<th>Bacaan</th>
+<th>28</th>
+<th>28</th>
+<th><strong>35</strong></th>
+<th>28</th>
+<th>28</th>
+<th>31</th>
+<th>31</th>
+<th>31</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Setelah disaring</td>
+<td>28</td>
+<td>28</td>
+<td><strong>28</strong></td>
+<td>28</td>
+<td>28</td>
+<td>28</td>
+<td>31</td>
+<td>31</td>
+</tr>
+</tbody>
+</table>
+<p>Satu lonjakan 35 diabaikan. Tapi waktu suhunya sungguhan naik ke 31, kipasnya telat beberapa detik. Lebih tenang berarti lebih lambat, dan itu selalu tukar-menukar.</p>
+<p><strong>Yang perlu diingat:</strong> suhu di kabar dan jawaban bot masih memakai bacaan mentah, jadi angkanya bisa sedikit berbeda dengan yang dipakai kipas.</p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Navigasi Footer">
+        <a href="../kabel/" class="btn btn-neutral float-left" title="Tes kabel jumper"><span class="icon icon-circle-arrow-left"></span> Sebelumnya</a>
+        <a href="../masalah/" class="btn btn-neutral float-right" title="Kalau ada masalah">Selanjutnya <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Dibangun dengan <a href="https://www.mkdocs.org/">MkDocs</a> menggunakan <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> yang disediakan oleh <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versi">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/hendrieepis/esp32-buku-catatan" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="../kabel/" style="color: #fcfcfc">&laquo; Sebelumnya</a></span>
+    
+    
+      <span><a href="../masalah/" style="color: #fcfcfc">Selanjutnya &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
